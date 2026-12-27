@@ -27,6 +27,8 @@ Raspberry Pi(3/4/5)
   17. A small round speaker, the gnd and 5v should be exposed so you can solder the wires( https://www.amazon.in/MECCANIXITY-Speakers-Internal-Multimedia-Advertising/dp/B0H2ZLT7QB is a good example)
   18. MAX98357A Amplifier
 
+
+
   
   
 
