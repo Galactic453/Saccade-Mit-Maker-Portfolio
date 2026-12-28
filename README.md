@@ -27,7 +27,7 @@ Components:
   19. MAX98357A Amplifier
   20. A small camera
 
-Update-28.dec.2026
+### Update-28.dec.2026
 
   Replaced glue pads in bottom tier plate with empty space to add a perfboard to create a power distribution system.
 
