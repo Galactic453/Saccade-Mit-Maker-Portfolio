@@ -5,7 +5,7 @@ So basically, how the robot is going to be made is using three custom 3D printed
 
 The special thing about this is to attach the components, there are 3x2mm magnet holes. Which I will stick the magnets in them, screw the screws and hex nut below the PCBs in a way that the hex nut bottom is flat then stick them to the magnet allowing you to easily attach and remove them.
 
-Components:
+### Components:
   1. Raspberry Pi(3/4/5)
   2. ESP32
   3. PCA Servo Driver
