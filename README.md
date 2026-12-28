@@ -1,5 +1,5 @@
 # Saccade-Mit-Maker-s-Portfolio
-This is my journey of making Saccade, a desktop assistant robotic with animatronics eyes. I'm making it for my Mit Maker's Portflolio.
+This is my journey of making Saccade, a desktop assistant robotic with animatronics eyes. I'm making it for my Mit Maker Portflolio.
 
 So basically, how the robot is going to be made is using three custom 3D printed plates which holds the components like the Raspberry pi, ESP32, PCA servo driver, the animatronics eyes, et cetera.
 
